@@ -1,0 +1,27 @@
+# Сборка
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.pdb
+build/
+out/
+
+# VS Code локальное
+.vscode/ipch/
+.vscode/*.db
+.vscode/browse.vc.db
+
+# Секреты — НИКОГДА в git
+.env
+.env.local
+*.key
+*.secret
+*.pem
+
+# ОС
+Thumbs.db
+.DS_Store
+desktop.ini
